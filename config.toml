@@ -1,0 +1,74 @@
+baseURL = 'http://example.org/'
+languageCode = 'en-us'
+title = 'Blogging with Hugo and Cloud Build'
+theme = "hello-friend-ng"
+
+enableRobotsTXT = true
+enableEmoji     = true
+canonifyURLs    = true
+
+[pagination]
+  pagerSize = 10
+
+[taxonomies]
+  tag      = "tags"
+  category = "categories"
+
+[params]
+  dateform        = "Jan 2, 2006"
+  dateformShort   = "Jan 2"
+  dateformNum     = "2006-01-02"
+  dateformNumTime = "2006-01-02 15:04"
+
+  description = "A blog about building and shipping static sites with Hugo, Google Cloud Build, and Firebase Hosting."
+  keywords    = "hugo, cloud build, firebase, devops, static site, ci/cd"
+
+  homeSubtitle            = "Notes on Hugo, Cloud Build, and Firebase"
+  disableReadOtherPosts   = false
+  enableThemeToggle       = true
+  enableSharingButtons    = true
+  enableReadingTime       = true
+  enableGlobalLanguageMenu = false
+
+  [params.author]
+    name = "Site Author"
+
+  [params.logo]
+    logoMark     = ">"
+    logoText     = "hello"
+    logoHomeLink = "/"
+
+  [params.footer]
+    trademark  = 2026
+    rss        = true
+    copyright  = true
+    author     = false
+    bottomText = [
+      "Built with <a href=\"https://gohugo.io\" target=\"_blank\" rel=\"noopener\">Hugo</a>, deployed via <a href=\"https://cloud.google.com/build\" target=\"_blank\" rel=\"noopener\">Cloud Build</a> and <a href=\"https://firebase.google.com/products/hosting\" target=\"_blank\" rel=\"noopener\">Firebase Hosting</a>."
+    ]
+
+  [[params.social]]
+    name = "github"
+    url  = "https://github.com/"
+
+  [[params.social]]
+    name = "email"
+    url  = "mailto:hello@example.com"
+
+[languages]
+  [languages.en]
+    weight    = 1
+    copyright = '<a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener">CC BY-NC 4.0</a>'
+  [languages.en.params]
+    subtitle = "Cloud & DevOps notes"
+
+[menu]
+  [[menu.main]]
+    identifier = "about"
+    name       = "About"
+    url        = "/about/"
+
+  [[menu.main]]
+    identifier = "posts"
+    name       = "Blog"
+    url        = "/posts/"

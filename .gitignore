@@ -1,0 +1,19 @@
+# Hugo build output
+/public/
+/resources/
+.hugo_build.lock
+
+# Firebase
+.firebase/
+firebase-debug.log
+firebase-debug.*.log
+.firebaserc
+
+# Node (if theme tooling is used)
+node_modules/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
