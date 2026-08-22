@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Ci-Cd on Blogging with Hugo and Cloud Build</title>
+		<link>http://localhost:1313/tags/ci-cd/</link>
+		<description>Recent content in Ci-Cd on Blogging with Hugo and Cloud Build</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+			<copyright>&lt;a href=&#34;https://creativecommons.org/licenses/by-nc/4.0/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;CC BY-NC 4.0&lt;/a&gt;</copyright>
+		
+		
+			<lastBuildDate>Mon, 10 Aug 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/ci-cd/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Setting Up Cloud Build to Deploy a Hugo Site</title>
+				<link>http://localhost:1313/posts/setting-up-cloud-build-for-hugo/</link>
+				<pubDate>Mon, 10 Aug 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/setting-up-cloud-build-for-hugo/</guid>
+				<description>&lt;p&gt;A minimal &lt;code&gt;cloudbuild.yaml&lt;/code&gt; for deploying a Hugo site to Firebase Hosting&#xA;needs exactly three things: the Firebase CLI, a pinned Hugo binary, and a&#xA;deploy command.&lt;/p&gt;&#xA;&lt;h2 id=&#34;the-pipeline-step-by-step&#34;&gt;The pipeline, step by step&lt;/h2&gt;&#xA;&lt;p&gt;&lt;strong&gt;1. Fetch the Firebase CLI&lt;/strong&gt; — downloaded directly as a binary rather than&#xA;via &lt;code&gt;npm install&lt;/code&gt;, which keeps the build step fast and avoids Node version&#xA;drift between local and CI environments.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;2. Fetch a specific Hugo release&lt;/strong&gt; — pinning the version with a&#xA;substitution variable (&lt;code&gt;_HUGO_VERSION&lt;/code&gt;) means builds stay reproducible even&#xA;after new Hugo versions ship. Nothing is worse than a deploy that only&#xA;breaks in CI because it picked up a newer compiler than what you tested&#xA;locally.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

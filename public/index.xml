@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Blogging with Hugo and Cloud Build</title>
+		<link>http://localhost:1313/</link>
+		<description>Recent content on Blogging with Hugo and Cloud Build</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+			<copyright>&lt;a href=&#34;https://creativecommons.org/licenses/by-nc/4.0/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;CC BY-NC 4.0&lt;/a&gt;</copyright>
+		
+		
+			<lastBuildDate>Mon, 17 Aug 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>About</title>
+				<link>http://localhost:1313/about/</link>
+				<pubDate>Mon, 17 Aug 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/about/</guid>
+				<description>&lt;h2 id=&#34;what-this-site-is&#34;&gt;What this site is&lt;/h2&gt;&#xA;&lt;p&gt;This is a small blog about building and shipping static sites the boring,&#xA;reliable way — using &lt;strong&gt;Hugo&lt;/strong&gt; to generate the site, &lt;strong&gt;Google Cloud Build&lt;/strong&gt;&#xA;to automate the build, and &lt;strong&gt;Firebase Hosting&lt;/strong&gt; to serve it.&lt;/p&gt;&#xA;&lt;p&gt;The goal is simple: write short, practical posts about the tools involved&#xA;in that pipeline — Hugo theming and content structure, writing Cloud Build&#xA;configs, and configuring Firebase Hosting — so future-me (and anyone else&#xA;setting this up) doesn&amp;rsquo;t have to relearn it from scratch each time.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Why Hugo &#43; Cloud Build &#43; Firebase</title>
+				<link>http://localhost:1313/posts/why-hugo-cloud-build-firebase/</link>
+				<pubDate>Mon, 17 Aug 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/why-hugo-cloud-build-firebase/</guid>
+				<description>&lt;p&gt;There are dozens of ways to host a blog. Here&amp;rsquo;s why this one is built on&#xA;Hugo, Google Cloud Build, and Firebase Hosting specifically.&lt;/p&gt;&#xA;&lt;h2 id=&#34;hugo-fast-no-runtime&#34;&gt;Hugo: fast, no runtime&lt;/h2&gt;&#xA;&lt;p&gt;Hugo compiles Markdown into plain HTML/CSS/JS at build time. There&amp;rsquo;s no&#xA;server-side runtime to patch, no database to back up, and builds finish in&#xA;well under a second for a site this size. That simplicity is the whole&#xA;point — fewer moving parts means fewer things that break at 2am.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Setting Up Cloud Build to Deploy a Hugo Site</title>
+				<link>http://localhost:1313/posts/setting-up-cloud-build-for-hugo/</link>
+				<pubDate>Mon, 10 Aug 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/setting-up-cloud-build-for-hugo/</guid>
+				<description>&lt;p&gt;A minimal &lt;code&gt;cloudbuild.yaml&lt;/code&gt; for deploying a Hugo site to Firebase Hosting&#xA;needs exactly three things: the Firebase CLI, a pinned Hugo binary, and a&#xA;deploy command.&lt;/p&gt;&#xA;&lt;h2 id=&#34;the-pipeline-step-by-step&#34;&gt;The pipeline, step by step&lt;/h2&gt;&#xA;&lt;p&gt;&lt;strong&gt;1. Fetch the Firebase CLI&lt;/strong&gt; — downloaded directly as a binary rather than&#xA;via &lt;code&gt;npm install&lt;/code&gt;, which keeps the build step fast and avoids Node version&#xA;drift between local and CI environments.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;2. Fetch a specific Hugo release&lt;/strong&gt; — pinning the version with a&#xA;substitution variable (&lt;code&gt;_HUGO_VERSION&lt;/code&gt;) means builds stay reproducible even&#xA;after new Hugo versions ship. Nothing is worse than a deploy that only&#xA;breaks in CI because it picked up a newer compiler than what you tested&#xA;locally.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Firebase Hosting Config, Explained Line by Line</title>
+				<link>http://localhost:1313/posts/firebase-hosting-config-explained/</link>
+				<pubDate>Mon, 03 Aug 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/firebase-hosting-config-explained/</guid>
+				<description>&lt;p&gt;&lt;code&gt;firebase.json&lt;/code&gt; for a Hugo site is short, but every line does something&#xA;specific worth understanding rather than copy-pasting blindly.&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-json&#34; data-lang=&#34;json&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;{&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#f92672&#34;&gt;&amp;#34;hosting&amp;#34;&lt;/span&gt;: {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#f92672&#34;&gt;&amp;#34;public&amp;#34;&lt;/span&gt;: &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;public&amp;#34;&lt;/span&gt;,&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#f92672&#34;&gt;&amp;#34;ignore&amp;#34;&lt;/span&gt;: [&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;firebase.json&amp;#34;&lt;/span&gt;, &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;**/.*&amp;#34;&lt;/span&gt;, &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;**/node_modules/**&amp;#34;&lt;/span&gt;],&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#f92672&#34;&gt;&amp;#34;cleanUrls&amp;#34;&lt;/span&gt;: &lt;span style=&#34;color:#66d9ef&#34;&gt;true&lt;/span&gt;,&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#f92672&#34;&gt;&amp;#34;rewrites&amp;#34;&lt;/span&gt;: [&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      { &lt;span style=&#34;color:#f92672&#34;&gt;&amp;#34;source&amp;#34;&lt;/span&gt;: &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;**&amp;#34;&lt;/span&gt;, &lt;span style=&#34;color:#f92672&#34;&gt;&amp;#34;destination&amp;#34;&lt;/span&gt;: &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;/index.html&amp;#34;&lt;/span&gt; }&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    ]&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  }&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;}&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;&lt;code&gt;public&lt;/code&gt;&lt;/strong&gt; — points Firebase at Hugo&amp;rsquo;s build output folder. Hugo writes&#xA;the generated site to &lt;code&gt;public/&lt;/code&gt; by default, so this has to match wherever&#xA;&lt;code&gt;hugo&lt;/code&gt; actually puts the files.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;code&gt;ignore&lt;/code&gt;&lt;/strong&gt; — keeps dotfiles, &lt;code&gt;firebase.json&lt;/code&gt; itself, and any stray&#xA;&lt;code&gt;node_modules&lt;/code&gt; out of the deployed bundle. Doesn&amp;rsquo;t affect the build, just&#xA;keeps the deployed artifact clean.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

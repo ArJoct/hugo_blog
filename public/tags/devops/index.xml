@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Devops on Blogging with Hugo and Cloud Build</title>
+		<link>http://localhost:1313/tags/devops/</link>
+		<description>Recent content in Devops on Blogging with Hugo and Cloud Build</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+			<copyright>&lt;a href=&#34;https://creativecommons.org/licenses/by-nc/4.0/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;CC BY-NC 4.0&lt;/a&gt;</copyright>
+		
+		
+			<lastBuildDate>Mon, 17 Aug 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/devops/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Why Hugo &#43; Cloud Build &#43; Firebase</title>
+				<link>http://localhost:1313/posts/why-hugo-cloud-build-firebase/</link>
+				<pubDate>Mon, 17 Aug 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/why-hugo-cloud-build-firebase/</guid>
+				<description>&lt;p&gt;There are dozens of ways to host a blog. Here&amp;rsquo;s why this one is built on&#xA;Hugo, Google Cloud Build, and Firebase Hosting specifically.&lt;/p&gt;&#xA;&lt;h2 id=&#34;hugo-fast-no-runtime&#34;&gt;Hugo: fast, no runtime&lt;/h2&gt;&#xA;&lt;p&gt;Hugo compiles Markdown into plain HTML/CSS/JS at build time. There&amp;rsquo;s no&#xA;server-side runtime to patch, no database to back up, and builds finish in&#xA;well under a second for a site this size. That simplicity is the whole&#xA;point — fewer moving parts means fewer things that break at 2am.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
